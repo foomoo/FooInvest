@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Counselor</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Investment Counselor</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#dashboard">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#institutions">1. Institutions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reports">2. Reports</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#indicators">3. Indicators</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#assessment">4. Assessment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#results">5. Results</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div id="content">
+            <h1>Welcome to Investment Counselor</h1>
+            <p>Systematically evaluate global equity investment value.</p>
+            
+            <button id="runAnalysisBtn" class="btn btn-success mb-3">Run Full Analysis</button>
+
+            <div class="card mt-3">
+                <div class="card-header">
+                    Mission Progress
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            1. Institution Screening
+                            <span id="status-1" class="badge bg-secondary rounded-pill">Pending</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            2. Report Collection
+                            <span id="status-2" class="badge bg-secondary rounded-pill">Pending</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            3. Indicator Construction
+                            <span id="status-3" class="badge bg-secondary rounded-pill">Pending</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            4. Value Assessment
+                            <span id="status-4" class="badge bg-secondary rounded-pill">Pending</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            5. Final Delivery
+                            <span id="status-5" class="badge bg-secondary rounded-pill">Pending</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="results-section" class="mt-4" style="display:none;">
+                <h2>Top 20 Investment Recommendations</h2>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Ticker</th>
+                            <th>Sector</th>
+                            <th>Score</th>
+                            <th>Recommendation</th>
+                            <th>Target Position</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results-table-body">
+                    </tbody>
+                </table>
+            </div>
+            
+            <div id="institutions-section" class="mt-4" style="display:none;">
+                <h2>Selected Institutions</h2>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Type</th>
+                            <th>Geography</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody id="institutions-table-body">
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>
